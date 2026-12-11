@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Auto Clicker</string>
+    <string name="accessibility_service_label">Auto Clicker</string>
+    <string name="accessibility_service_description">Digunakan untuk mensimulasikan ketukan (tap) pada koordinat layar sesuai target yang Anda tentukan. Layanan ini tidak membaca atau menyimpan isi layar.</string>
+
+    <string name="main_title">Auto Clicker</string>
+    <string name="main_subtitle">Aktifkan kedua izin di bawah, lalu tampilkan panel melayang.</string>
+    <string name="perm_accessibility_title">1. Layanan Aksesibilitas</string>
+    <string name="perm_overlay_title">2. Tampilkan di atas aplikasi lain</string>
+    <string name="status_enabled">Status: AKTIF ✓</string>
+    <string name="status_disabled">Status: BELUM AKTIF ✗</string>
+    <string name="btn_open_accessibility">Buka Pengaturan Aksesibilitas</string>
+    <string name="btn_open_overlay">Buka Pengaturan Overlay</string>
+    <string name="btn_check_status">Cek Status</string>
+    <string name="btn_start_floating">Tampilkan Panel Melayang</string>
+    <string name="btn_stop_floating">Hentikan Panel Melayang</string>
+    <string name="toast_status_ok">Semua izin sudah aktif.</string>
+    <string name="toast_status_missing">Masih ada izin yang belum aktif.</string>
+    <string name="toast_need_permissions">Aktifkan kedua izin terlebih dahulu.</string>
+    <string name="toast_cannot_open_settings">Tidak dapat membuka pengaturan.</string>
+    <string name="main_hint">Cara pakai: tampilkan panel, geser lingkaran bernomor ke titik yang ingin diketuk, lalu tekan tombol Play.</string>
+
+    <string name="cd_drag">Geser panel</string>
+    <string name="cd_play">Mulai atau jeda auto click</string>
+    <string name="cd_add">Tambah titik target</string>
+    <string name="cd_remove">Hapus titik target terakhir</string>
+    <string name="cd_settings">Pengaturan</string>
+    <string name="cd_close">Tutup panel</string>
+
+    <string name="settings_title">Pengaturan Klik</string>
+    <string name="settings_interval">Interval klik (milidetik)</string>
+    <string name="settings_duration">Durasi sentuhan (milidetik)</string>
+    <string name="settings_random">Random Delay (±10–30 ms)</string>
+    <string name="btn_save">Simpan</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="toast_saved">Pengaturan disimpan.</string>
+    <string name="toast_invalid_input">Isi angka yang valid. Interval minimal 10 ms dan durasi minimal 1 ms.</string>
+    <string name="toast_pause_first">Jeda auto click terlebih dahulu.</string>
+
+    <string name="toast_accessibility_off">Layanan Aksesibilitas belum aktif.</string>
+    <string name="toast_no_target">Tambahkan minimal satu target.</string>
+    <string name="toast_max_target">Jumlah target maksimum tercapai.</string>
+    <string name="toast_overlay_missing">Izin overlay belum diberikan.</string>
+    <string name="toast_service_lost">Layanan Aksesibilitas terputus. Auto click dihentikan.</string>
+
+    <string name="notif_channel_name">Auto Clicker</string>
+    <string name="notif_title">Auto Clicker aktif</string>
+    <string name="notif_text_idle">Panel melayang siap digunakan (dijeda).</string>
+    <string name="notif_text_running">Auto click sedang berjalan.</string>
+    <string name="notif_action_stop">Hentikan</string>
+</resources>
